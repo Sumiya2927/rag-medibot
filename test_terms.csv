@@ -1,0 +1,45 @@
+term,meaning
+CBC,Complete Blood Count: Measures overall health and detects a wide range of disorders.
+WBC,White Blood Cell count: A high count may indicate your body is fighting an infection.
+RBC,Red Blood Cell count: Low levels can be a sign of anemia.
+Hemoglobin,The protein in red blood cells that carries oxygen.
+Hematocrit,The proportion of your blood that consists of red blood cells.
+Platelets,Tiny blood cells that help your body form clots to stop bleeding.
+MCV,Mean Corpuscular Volume: Measures the average size of your red blood cells.
+MCH,Mean Corpuscular Hemoglobin: The average amount of hemoglobin in each red blood cell.
+MCHC,MCH Concentration: The concentration of hemoglobin in a certain amount of blood.
+RDW,Red Cell Distribution Width: A measure of the variation in red blood cell size.
+Neutrophils,A type of white blood cell that helps fight infection, especially bacterial infections.
+Lymphocytes,A type of white blood cell that is common in your lymphatic system. High in viral infections.
+Monocytes,A type of white blood cell that helps fight certain infections and helps other white blood cells remove dead or damaged tissues.
+Eosinophils,A type of disease-fighting white blood cell. High levels can indicate an allergic reaction or parasitic infection.
+Basophils,A type of white blood cell involved in allergic responses.
+ESR,Erythrocyte Sedimentation Rate: A test that can reveal inflammatory activity in your body.
+CRP,C-Reactive Protein: A substance produced by the liver in response to inflammation.
+TSH,Thyroid Stimulating Hormone: A hormone that controls your thyroid gland.
+T3,Triiodothyronine: A thyroid hormone that affects many body processes.
+T4,Thyroxine: The main hormone secreted by the thyroid gland.
+Creatinine,A waste product from the normal breakdown of muscle tissue. The level of creatinine in the blood is a good indicator of kidney function.
+Urea,A waste product that your kidneys filter from your blood.
+BUN,Blood Urea Nitrogen: Another marker of kidney function.
+eGFR,Estimated Glomerular Filtration Rate: A measure of how well the kidneys are filtering wastes from the blood.
+Glucose,Blood sugar level. High levels can be a sign of diabetes.
+HbA1c,A test that measures your average blood sugar levels over the past 3 months.
+Cholesterol,A waxy substance found in your blood. High cholesterol can lead to heart disease.
+HDL,High-Density Lipoprotein: Often called "good" cholesterol.
+LDL,Low-Density Lipoprotein: Often called "bad" cholesterol.
+Triglycerides,A type of fat found in your blood.
+SGPT,A liver enzyme. High levels can indicate liver damage.
+SGOT,Another liver enzyme. High levels can also indicate liver damage.
+ALP,Alkaline Phosphatase: An enzyme found throughout the body, but it is mostly found in the liver, bones, kidneys, and digestive system.
+Bilirubin,A yellowish substance made during the body's normal process of breaking down red blood cells. High levels may indicate liver problems.
+Albumin,The main protein in blood plasma. Low levels can indicate liver or kidney issues.
+Total Protein,Measures the total amount of two classes of proteins found in the fluid portion of your blood: albumin and globulin.
+Calcium,A mineral essential for bones, nerves, and muscles.
+Sodium,An electrolyte that helps control fluid balance in your body.
+Potassium,A mineral that is important for heart and nerve function.
+Vitamin D,A nutrient that helps the body absorb calcium. Low levels can lead to bone problems.
+Vitamin B12,A nutrient that helps keep the body's nerve and blood cells healthy.
+Iron,A mineral that the body needs for growth and development, particularly for making hemoglobin.
+Ferritin,A blood protein that contains iron. A low ferritin level can indicate an iron deficiency.
+PSA,Prostate-Specific Antigen: A protein produced by the prostate gland. High levels can be a marker for prostate issues.
